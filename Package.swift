@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ScanbotBarcodeScannerSDK",
-            url: "https://download.scanbot.io/barcode-scanner-sdk/ios/pre/xcframeworks/RC9/scanbot-ios-barcode-scanner-sdk-xcframework-11.0.0.zip",
-            checksum: "e9f49306e133f662d9a9985411a7cc7639290abfbb77297b963a6c6eb1a788f4"
+            url: "https://download.scanbot.io/barcode-scanner-sdk/ios/pre/xcframeworks/RC10/scanbot-ios-barcode-scanner-sdk-xcframework-11.0.0.zip",
+            checksum: "03968f01b7b12b5fec397d44a0dda920cc35a1b39f3e0b31e36acdd3d8c783d5"
         ),
     ]
 )
